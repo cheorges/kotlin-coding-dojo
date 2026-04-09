@@ -1,0 +1,112 @@
+[
+  {
+    "ticket_id": "T001",
+    "user_id": "U001",
+    "title": "Cannot access SAP from home office",
+    "description": "Since Monday I cannot connect to SAP when working from home. VPN connects fine but SAP login times out after 30 seconds.",
+    "status": "open",
+    "priority": "high",
+    "category": "remote-access",
+    "created_at": "2026-04-07T09:15:00Z",
+    "updated_at": "2026-04-07T14:30:00Z"
+  },
+  {
+    "ticket_id": "T002",
+    "user_id": "U002",
+    "title": "Request for Docker Desktop license",
+    "description": "I need a Docker Desktop license for local development. Currently using version 4.x on trial which expires next week.",
+    "status": "open",
+    "priority": "medium",
+    "category": "software-request",
+    "created_at": "2026-04-06T11:00:00Z",
+    "updated_at": "2026-04-06T11:00:00Z"
+  },
+  {
+    "ticket_id": "T003",
+    "user_id": "U003",
+    "title": "VPN disconnects every 30 minutes",
+    "description": "My VPN connection drops approximately every 30 minutes. I have to reconnect manually each time. This started after the latest Windows update.",
+    "status": "open",
+    "priority": "high",
+    "category": "vpn",
+    "created_at": "2026-04-05T08:45:00Z",
+    "updated_at": "2026-04-08T10:00:00Z"
+  },
+  {
+    "ticket_id": "T004",
+    "user_id": "U001",
+    "title": "Outlook calendar sync broken",
+    "description": "My Outlook calendar is not syncing with my mobile phone. I've tried removing and re-adding the account but it still doesn't work.",
+    "status": "open",
+    "priority": "low",
+    "category": "email",
+    "created_at": "2026-04-08T13:20:00Z",
+    "updated_at": "2026-04-08T13:20:00Z"
+  },
+  {
+    "ticket_id": "T005",
+    "user_id": "U003",
+    "title": "Need access to SharePoint HR folder",
+    "description": "I need read/write access to the SharePoint HR-Confidential folder for the upcoming audit preparation.",
+    "status": "open",
+    "priority": "medium",
+    "category": "access-request",
+    "created_at": "2026-04-07T16:00:00Z",
+    "updated_at": "2026-04-07T16:00:00Z"
+  },
+  {
+    "ticket_id": "T006",
+    "user_id": "U005",
+    "title": "Jenkins pipeline failing on deploy stage",
+    "description": "The production deployment pipeline has been failing since Thursday. Error: 'Connection refused to artifact registry'. Staging works fine.",
+    "status": "open",
+    "priority": "critical",
+    "category": "devops",
+    "created_at": "2026-04-04T17:30:00Z",
+    "updated_at": "2026-04-08T09:00:00Z"
+  },
+  {
+    "ticket_id": "T007",
+    "user_id": "U005",
+    "title": "Kubernetes cluster node not ready",
+    "description": "Node worker-3 in the production cluster is showing NotReady status. Pods are being evicted. Need urgent investigation.",
+    "status": "open",
+    "priority": "critical",
+    "category": "devops",
+    "created_at": "2026-04-08T07:00:00Z",
+    "updated_at": "2026-04-08T16:45:00Z"
+  },
+  {
+    "ticket_id": "T008",
+    "user_id": "U004",
+    "title": "Adobe Creative Cloud installation",
+    "description": "Please install Adobe Creative Cloud (Photoshop + Illustrator) on my workstation. Approved by department head.",
+    "status": "closed",
+    "priority": "low",
+    "category": "software-request",
+    "created_at": "2026-03-28T10:00:00Z",
+    "updated_at": "2026-04-01T14:00:00Z"
+  },
+  {
+    "ticket_id": "T009",
+    "user_id": "U002",
+    "title": "Git SSH key not working after laptop replacement",
+    "description": "Got a new laptop last week. Generated new SSH keys but cannot push to our GitLab instance. Permission denied (publickey).",
+    "status": "closed",
+    "priority": "medium",
+    "category": "development-tools",
+    "created_at": "2026-04-01T09:30:00Z",
+    "updated_at": "2026-04-02T11:15:00Z"
+  },
+  {
+    "ticket_id": "T010",
+    "user_id": "U003",
+    "title": "Password reset for Active Directory",
+    "description": "Locked out of my account after too many failed login attempts. Need AD password reset.",
+    "status": "closed",
+    "priority": "high",
+    "category": "account-access",
+    "created_at": "2026-04-03T07:50:00Z",
+    "updated_at": "2026-04-03T08:10:00Z"
+  }
+]

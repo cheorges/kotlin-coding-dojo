@@ -1,0 +1,44 @@
+[
+  {
+    "article_id": "KB001",
+    "title": "VPN Setup and Troubleshooting",
+    "category": "vpn",
+    "tags": ["vpn", "remote-access", "network", "connection"],
+    "content": "## VPN Setup\n\n1. Download the Cisco AnyConnect client from https://vpn.company.ch\n2. Install and open the application\n3. Enter server address: vpn.company.ch\n4. Login with your Active Directory credentials\n\n## Troubleshooting\n\n- **Connection drops frequently**: Check if your Windows Firewall is blocking Cisco AnyConnect. Go to Settings > Firewall > Allow an app > ensure AnyConnect is allowed on both Private and Public networks.\n- **Cannot connect at all**: Try switching between WiFi and mobile hotspot to rule out local network issues.\n- **Slow connection**: Close bandwidth-heavy applications (Teams video, large downloads). VPN bandwidth is shared.\n- **After Windows Update issues**: Uninstall and reinstall AnyConnect. Some Windows updates reset firewall rules."
+  },
+  {
+    "article_id": "KB002",
+    "title": "Password Reset Procedures",
+    "category": "account-access",
+    "tags": ["password", "reset", "active-directory", "account", "locked"],
+    "content": "## Self-Service Password Reset\n\n1. Go to https://passwordreset.company.ch\n2. Enter your username (format: firstname.lastname)\n3. Verify your identity via SMS or authenticator app\n4. Set a new password (min. 12 characters, must include uppercase, lowercase, number, special character)\n\n## If Self-Service Is Not Available\n\n1. Contact IT Helpdesk: helpdesk@company.ch or +41 58 123 45 67\n2. Provide your employee ID and answer security questions\n3. A temporary password will be sent to your verified mobile number\n\n## Account Lockout\n\nAccounts are locked after 5 failed login attempts. Wait 30 minutes for automatic unlock, or contact IT Helpdesk for immediate unlock."
+  },
+  {
+    "article_id": "KB003",
+    "title": "Software Installation Requests",
+    "category": "software-request",
+    "tags": ["software", "installation", "request", "license"],
+    "content": "## How to Request Software\n\n1. Open the IT Service Portal: https://serviceportal.company.ch\n2. Navigate to 'Software Request'\n3. Search for the software you need\n4. Fill in the justification and select your cost center\n5. Submit - your manager will receive an approval request\n\n## Standard Software (Pre-Approved)\n\nThe following can be installed without approval:\n- Microsoft Office 365, Visual Studio Code, Slack, Zoom, 7-Zip, Notepad++\n\n## Licensed Software\n\nRequires manager approval and budget allocation:\n- Adobe Creative Cloud, JetBrains IDEs, Docker Desktop, Tableau\n\n## Processing Time\n\n- Standard software: 1 business day\n- Licensed software: 3-5 business days (after approval)"
+  },
+  {
+    "article_id": "KB004",
+    "title": "Email and Outlook Troubleshooting",
+    "category": "email",
+    "tags": ["email", "outlook", "calendar", "sync", "mobile"],
+    "content": "## Outlook Mobile Sync Issues\n\n1. Remove the account from your mobile Outlook app\n2. Clear the app cache (Settings > Apps > Outlook > Clear Cache)\n3. Re-add the account using these settings:\n   - Server: outlook.office365.com\n   - Security: SSL/TLS\n   - Port: 443\n4. Ensure 'Sync Calendar' is enabled in account settings\n\n## Calendar Not Syncing\n\n- Check that calendar sync is enabled: Outlook > Settings > Account > Sync Calendar\n- Verify your device has internet connectivity\n- Try toggling airplane mode on/off\n- If shared calendars don't sync: these must be added via Outlook Web (outlook.office365.com)\n\n## Large Mailbox Performance\n\n- Archive emails older than 1 year: File > Tools > Clean Up Old Items\n- Reduce cache mode period: File > Account Settings > Change > Mail to keep offline: 6 months"
+  },
+  {
+    "article_id": "KB005",
+    "title": "Remote Access to Internal Applications",
+    "category": "remote-access",
+    "tags": ["remote", "access", "sap", "internal", "applications", "home-office"],
+    "content": "## Accessing Internal Apps Remotely\n\nAll internal applications require an active VPN connection. See KB001 for VPN setup.\n\n## SAP Access from Home Office\n\n1. Connect to VPN first\n2. Open SAP GUI or access via https://sap.company.ch\n3. If SAP times out:\n   - Ensure VPN shows 'Connected' status\n   - Try the web interface instead of SAP GUI\n   - Clear browser cache and cookies for sap.company.ch\n   - Check if your SAP account is still active (contact SAP team: sap-support@company.ch)\n\n## Citrix Virtual Desktop\n\nFor applications not available via VPN:\n1. Go to https://citrix.company.ch\n2. Login with AD credentials\n3. Launch the virtual desktop\n4. All internal applications are available within the virtual desktop"
+  },
+  {
+    "article_id": "KB006",
+    "title": "Development Tools Setup Guide",
+    "category": "development-tools",
+    "tags": ["git", "ssh", "gitlab", "development", "setup", "docker"],
+    "content": "## Git/GitLab SSH Setup\n\n1. Generate SSH key: `ssh-keygen -t ed25519 -C 'your.email@company.ch'`\n2. Copy public key: `cat ~/.ssh/id_ed25519.pub`\n3. Add to GitLab: Profile > SSH Keys > Add Key\n4. Test connection: `ssh -T git@gitlab.company.ch`\n\n## Common SSH Issues\n\n- **Permission denied**: Ensure your public key is added to GitLab (not the private key!)\n- **After laptop replacement**: Generate new keys, old keys are invalidated\n- **Multiple SSH keys**: Use ~/.ssh/config to specify which key for which host\n\n## Docker Desktop\n\n- Requires a license for commercial use (submit software request - see KB003)\n- Alternative: Podman is available as a free alternative and pre-approved"
+  }
+]

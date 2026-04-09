@@ -1,0 +1,47 @@
+[
+  {
+    "user_id": "U001",
+    "name": "Anna Müller",
+    "email": "anna.mueller@company.ch",
+    "department": "Finance",
+    "role": "Senior Accountant",
+    "location": "Zürich",
+    "open_tickets": ["T001", "T004"]
+  },
+  {
+    "user_id": "U002",
+    "name": "Marco Bianchi",
+    "email": "marco.bianchi@company.ch",
+    "department": "Engineering",
+    "role": "Software Developer",
+    "location": "Bern",
+    "open_tickets": ["T002"]
+  },
+  {
+    "user_id": "U003",
+    "name": "Sarah Weber",
+    "email": "sarah.weber@company.ch",
+    "department": "HR",
+    "role": "HR Manager",
+    "location": "Zürich",
+    "open_tickets": ["T003", "T005"]
+  },
+  {
+    "user_id": "U004",
+    "name": "Thomas Keller",
+    "email": "thomas.keller@company.ch",
+    "department": "Marketing",
+    "role": "Marketing Specialist",
+    "location": "Basel",
+    "open_tickets": []
+  },
+  {
+    "user_id": "U005",
+    "name": "Lisa Brunner",
+    "email": "lisa.brunner@company.ch",
+    "department": "Engineering",
+    "role": "DevOps Engineer",
+    "location": "Bern",
+    "open_tickets": ["T006", "T007"]
+  }
+]
